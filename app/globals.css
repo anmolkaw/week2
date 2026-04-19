@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Avenir Next", "SF Pro Text", "IBM Plex Sans", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Sora", "Avenir Next", "SF Pro Display", "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", "Menlo", "Monaco", monospace;
+  --background: 220 40% 5%;
+  --foreground: 214 32% 92%;
+  --card: 222 44% 10%;
+  --border: 217 26% 20%;
+  --ring: 191 96% 70%;
+  --muted: 219 28% 15%;
+  --muted-foreground: 218 20% 66%;
+  --primary: 190 96% 74%;
+  --primary-foreground: 217 45% 10%;
+  --accent: 215 98% 74%;
+  --accent-foreground: 217 45% 10%;
+  --success: 153 70% 50%;
+  --warning: 44 90% 58%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(35, 96, 180, 0.18), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(8, 145, 178, 0.14), transparent 40%), hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+::selection {
+  background: rgba(103, 232, 249, 0.3);
+  color: #f8fbff;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .mask-fade-bottom {
+    mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+  }
+}
